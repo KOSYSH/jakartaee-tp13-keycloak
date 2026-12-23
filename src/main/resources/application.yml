@@ -1,0 +1,19 @@
+server:
+  address: 127.0.0.1
+  port: 18063
+spring:
+  application:
+    name: tp13-oauth2-keycloak
+  security:
+    oauth2:
+      client:
+        registration:
+          keycloak:
+            client-id: spring-oauth-client
+            client-secret: ${TP13_CLIENT_SECRET}
+            authorization-grant-type: authorization_code
+            redirect-uri: "{baseUrl}/login/oauth2/code/{registrationId}"
+            scope: [openid, profile, email]
+        provider:
+          keycloak:
+            issuer-uri: ${TP13_ISSUER_URI:http://127.0.0.1:18080/realms/ens-realm}

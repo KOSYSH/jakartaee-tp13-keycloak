@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TP13 · Profil utilisateur</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+<body>
+<main>
+    <p class="tag">JakartaEE · TP13</p>
+    <h1>Profil utilisateur</h1>
+    <img class="avatar" th:src="${picture != null && !picture.isBlank()} ? ${picture} : @{/avatar.svg}" alt="Avatar du profil" width="72" height="72">
+    <dl>
+        <dt>Nom complet</dt><dd th:text="${name}"></dd>
+        <dt>Identifiant</dt><dd th:text="${username}"></dd>
+        <dt>Adresse e-mail</dt><dd th:text="${email}"></dd>
+    </dl>
+    <form th:action="@{/logout}" method="post">
+        <button class="button" type="submit">Se déconnecter</button>
+    </form>
+</main>
+</body>
+</html>

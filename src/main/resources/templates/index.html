@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TP13 · Authentification Keycloak</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+<body>
+<main>
+    <p class="tag">JakartaEE · TP13</p>
+    <h1>Authentification Keycloak</h1>
+    <p>Consultez votre profil après vous être connecté avec votre compte ENS de démonstration.</p>
+    <a class="button" th:href="@{/oauth2/authorization/keycloak}">Se connecter avec Keycloak</a>
+</main>
+</body>
+</html>
