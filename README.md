@@ -30,4 +30,8 @@ Le profil affiche le nom, l’identifiant, l’adresse e-mail et un avatar par d
 
 ![Retour à l’accueil après déconnexion](captures/04-deconnexion.jpg)
 
-Le bouton **Se déconnecter** ferme la session de l’application et celle de Keycloak. Une nouvelle ouverture de `/profile` revient à l’écran de connexion.
+Le bouton **Se déconnecter** ferme les sessions de l’application et de Keycloak, puis revient à l’accueil.
+
+![Retour au formulaire Keycloak après réouverture du profil](captures/05-reconnexion-apres-deconnexion.jpg)
+
+Rouvrir `/profile` après la déconnexion. Keycloak demande de se reconnecter.
